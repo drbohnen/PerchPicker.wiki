@@ -24,8 +24,10 @@ The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat L
 
 **Using Perch Picker:**
 
-**1.** Load a sample of passive acoustic data, apply pressure corrections and resample at 24,000 Hz. One would tryically feed in a 
-       file a new minute 
+**1.** Load a sample of passive acoustic data, apply pressure corrections and resample at 24,000 Hz. One would typically feed in a 
+       file a few minutes of data at a time. 
+
+**2.** Call the ppPerchPicker code: 
+
+
        
-For example, if you have soundtrap (_OceanInstruments NZ_) data 
-      >> 
