@@ -28,16 +28,22 @@ The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat L
        file a few minutes of data at a time. 
 
 **2.** Call the ppPerchPicker code: 
-[predictedLabels,predictedScores, etimes, Pcount, Ocount]=ppDeepPerchDetector(v24,station,fileID,rootdir,classifier,deleteflag,fstartdatetime) 
+
+[predictedLabels,predictedScores, etimes, Pcount, Ocount]= ... ppDeepPerchDetector(v24,station,fileID,rootdir,classifier,deleteflag,fstartdatetime) 
 
 
-INPUT 
+INPUT
+
 v24 =      waveform sampled at 24kHz unfiltered  
+
  station =  character string with name of station or site e.g., 'CB' 
+
  fileID  =  character string with ID for recording. e.g., If feeding 2-min 
            files use the file name from which the data were extracted 
+
  rootdir =  output directrories perch and other live here (for classified 
             scalogram images) 
+
 classifier =  the name of the classification object 
  deleteflag = 'perch', 'other', 'all', 'none'-specify what scalograms NOT 
               to keep for review  
