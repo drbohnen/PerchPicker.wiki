@@ -33,7 +33,7 @@ The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat L
 
 
 **INPUT**. 
-   v24 =      waveform sampled at 24kHz unfiltered.   
+      v24 =   waveform sampled at 24kHz unfiltered.   
    station =  character string with name of station or site e.g., 'CB'.  
    fileID  =  character string with ID for recording. e.g., If feeding 2-min 
            files use the file name from which the data were extracted.  
