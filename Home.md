@@ -7,7 +7,7 @@ PerchPicker is a MATLAB program designed to automate cataloging American Silver 
 The approach presented here for the automated cataloging of silver perch vocalization involves three main steps: (1) detection of candidate sounds of interest, (2) extraction of relevant acoustic features from the sounds, and (3) binary classification of the sounds based on these features.  
 
 
-Installation: 
+**Installation: **
 1.  Place the PerchPicker folder in your MATLAB path 
 2.  Install the ResNET50 model in MATLAB 
 
@@ -16,6 +16,12 @@ Installation:
     -> Open the "Deep Learning Toolbox Model for ResNet-50 Network" page in the search results.
     -> Click the Install button.
 
+**System Requirements** 
+3.  The code is developed assuming the user has a multi-core CPU and CUDA-enabled NVIDIA GPU (i.e., a modern workstation running windows v10/11 or Linux).  It will, however, run just fine -- although more slowly -- on Windows or Linux machine without a GPU or an OSX computer (where NVIDIA GPUs are not supported). 
+
 **Using Perch Picker**
 
-**1.** Load a sample of passive acoustic data, apply pressure corrections and resample at 24,000 Hz. 
+**1.** Load a sample of passive acoustic data, apply pressure corrections and resample at 24,000 Hz. One would tryically feed in a 
+       file a new minute 
+       For example, if you have soundtrap data 
+      >> 
