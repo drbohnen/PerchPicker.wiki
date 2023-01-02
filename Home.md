@@ -26,5 +26,6 @@ The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat L
 
 **1.** Load a sample of passive acoustic data, apply pressure corrections and resample at 24,000 Hz. One would tryically feed in a 
        file a new minute 
-       For example, if you have soundtrap data 
+       
+For example, if you have soundtrap (_OceanInstruments NZ_) data 
       >> 
