@@ -17,7 +17,10 @@ The approach presented here for the automated cataloging of silver perch vocaliz
     -> Click the Install button.
 
 **System Requirements:** 
-The code is developed assuming the user has a multi-core CPU and CUDA-enabled NVIDIA GPU (i.e., a modern workstation running windows v10/11 or Linux).  It will, however, run just fine -- although more slowly -- on Windows or Linux machine without a GPU or an OSX computer (where NVIDIA GPUs are not supported). 
+
+The code is developed assuming the user has a multi-core CPU and CUDA-enabled NVIDIA GPU (i.e., a modern workstation running windows v10/11 or Linux).  It will, however, run just fine -- although more slowly -- on Windows or Linux machines without GPUs or an OSX computer (where NVIDIA GPUs are not supported).   Just do a quick search of the .m file and comment/uncomment the lines where 'gpuarray' and 'gather' are called. 
+
+The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat Linux 8 and OSX v12 Monterey 
 
 **Using Perch Picker:**
 
