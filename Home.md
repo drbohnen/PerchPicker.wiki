@@ -7,7 +7,7 @@ PerchPicker is a MATLAB program designed to automate cataloging American Silver 
 The approach presented here for the automated cataloging of silver perch vocalization involves three main steps: (1) detection of candidate sounds of interest, (2) extraction of relevant acoustic features from the sounds, and (3) binary classification of the sounds based on these features.  
 
 
-**Installation:** 
+#Installation
 1.  Place the PerchPicker folder in your MATLAB path 
 2.  Install the ResNET50 model in MATLAB 
 
@@ -32,11 +32,9 @@ The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat L
 [predictedLabels,predictedScores, etimes, Pcount, Ocount]= ... ppDeepPerchDetector(v24,station,fileID,rootdir,classifier,deleteflag,fstartdatetime) 
 
 
-INPUT
-
-v24 =      waveform sampled at 24kHz unfiltered  
-
- station =  character string with name of station or site e.g., 'CB' 
+INPUT. 
+   v24 =      waveform sampled at 24kHz unfiltered.   
+   station =  character string with name of station or site e.g., 'CB'.  
 
  fileID  =  character string with ID for recording. e.g., If feeding 2-min 
            files use the file name from which the data were extracted 
