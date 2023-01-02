@@ -1,4 +1,4 @@
-**Welcome to the PerchPicker wiki!**
+# Welcome to the PerchPicker wiki!
 
 PerchPicker is a MATLAB program designed to automate cataloging American Silver Perch (Bairdiella chrysoura) calls in passive acoustic datasets. 
 
@@ -7,7 +7,7 @@ PerchPicker is a MATLAB program designed to automate cataloging American Silver 
 The approach presented here for the automated cataloging of silver perch vocalization involves three main steps: (1) detection of candidate sounds of interest, (2) extraction of relevant acoustic features from the sounds, and (3) binary classification of the sounds based on these features.  
 
 
-#Installation
+## Installation:
 1.  Place the PerchPicker folder in your MATLAB path 
 2.  Install the ResNET50 model in MATLAB 
 
@@ -16,13 +16,13 @@ The approach presented here for the automated cataloging of silver perch vocaliz
     -> Open the "Deep Learning Toolbox Model for ResNet-50 Network" page in the search results.
     -> Click the Install button.
 
-**System Requirements:** 
+## System Requirements:
 
 The code is developed assuming the user has a multi-core CPU and CUDA-enabled NVIDIA GPU (i.e., a modern workstation running windows v10/11 or Linux).  It will, however, run just fine -- although more slowly -- on Windows or Linux machines without GPUs or an OSX computer (where NVIDIA GPUs are not supported).   Just do a quick search of the .m file and comment/uncomment the lines where 'gpuarray' and 'gather' are called. 
 
 The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat Linux 8 and OSX v12 Monterey 
 
-**Using Perch Picker:**
+## Using Perch Picker:
 
 **1.** Load a sample of passive acoustic data, apply pressure corrections and resample at 24,000 Hz. One would typically feed in a 
        file a few minutes of data at a time. 
@@ -32,7 +32,7 @@ The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat L
 [predictedLabels,predictedScores, etimes, Pcount, Ocount]= ... ppDeepPerchDetector(v24,station,fileID,rootdir,classifier,deleteflag,fstartdatetime) 
 
 
-INPUT. 
+### INPUT
    v24 =      waveform sampled at 24kHz unfiltered.   
    station =  character string with name of station or site e.g., 'CB'.  
 
