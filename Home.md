@@ -46,12 +46,12 @@ The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat L
                  assign absolute time information to the detector.     
 
 **OUTPUT**.  
-   predictedLabels =  labels returned for each detection considered.  
-   predictedScores =  detection scores 
-   etimes  =  event times in seconds since the beginning of file. 
-   Pcount  =  total number of Perch Detections in waveform.  
-   Ocount  =  total number of Other Detections in waveform.  
+   **predictedLabels** =  labels returned for each detection considered.  
+   **predictedScores** =  detection scores 
+   **etimes**  =  event times in seconds since the beginning of file. 
+   **Pcount**  =  total number of Perch Detections in waveform.  
+   **Ocount**  =  total number of Other Detections in waveform.  
 
- written files include /perch and /other directories in rootdir where 
+ **written files include /perch and /other directories in rootdir where 
  scalogram are stored, along with a Otable.mat and Ptable.mat.    
- Note, if no perch sounds are classified Ptable.mat is not written.  
+ Note, if no perch sounds are classified Ptable.mat is not written.**   
