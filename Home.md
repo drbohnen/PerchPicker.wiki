@@ -54,10 +54,12 @@ The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat L
    **Pcount**  =  total number of Perch Detections in waveform.  
    **Ocount**  =  total number of Other Detections in waveform.  
 
- /perch and /other directories are created in the rootdir 
+ ./perch and ./other directories are created in the rootdir 
  here scalogram are stored, along with a Otable.mat and Ptable.mat.    
  Note, if no perch sounds are classified Ptable.mat is not written.  
 
 ## How it works: 
 
 ## Accessing the labeled data: 
+A Dryad Repository has been established to provide access to the labeled data used in training and testing: 
+PerchPicker Training Data for Classifier Model v7
