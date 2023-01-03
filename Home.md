@@ -32,7 +32,8 @@ The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat L
 [predictedLabels,predictedScores, etimes, Pcount, Ocount]= ... ppDeepPerchDetector(v24,station,fileID,rootdir,classifier,deleteflag,fstartdatetime) 
 
 
-**INPUT**. 
+**INPUT**  
+
    **v24** =   waveform sampled at 24kHz unfiltered.   
    **station** =  character string with name of station or site e.g., 'CB'.  
    **fileID**  =  character string with ID for recording. e.g., If feeding 2-min 
@@ -45,7 +46,8 @@ The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat L
    **fstartdatetime** = datetime object with start time of recording.  Used to 
                  assign absolute time information to the detector.     
 
-**OUTPUT**.  
+**OUTPUT**
+  
    **predictedLabels** =  labels returned for each detection considered.  
    **predictedScores** =  detection scores 
    **etimes**  =  event times in seconds since the beginning of file. 
