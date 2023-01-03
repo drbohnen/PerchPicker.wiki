@@ -60,3 +60,4 @@ The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat L
 
 ## How it works 
 
+## Accessing the labeled data 
