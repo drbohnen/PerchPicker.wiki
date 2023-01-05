@@ -4,7 +4,7 @@ The American silver perch (Bairdiella chrysoura) is a numerically dominant and e
 
 ![image](https://user-images.githubusercontent.com/56642536/210232691-acc4d4b5-7f94-49ad-8843-69d8136c6d65.png)
 
-Figure 1. 
+Figure 1.  Example a) spectrogram and b) waveform of silver perch chorusing. Red and black shaded areas identify periods with and without Silver Perch calling. c) Spectra and d) waveforms for these time windows. 
 
 PerchPicker's approach to automated cataloging of silver perch vocalizations involves three main steps: (1) detection of candidate sounds of interest, (2) extraction of relevant acoustic features from the sounds, and (3) binary classification of the sounds based on these features.  
 
