@@ -18,7 +18,7 @@ PerchPicker's approach to automated cataloging of silver perch vocalizations inv
     -> Open the "Deep Learning Toolbox Model for ResNet-50 Network" page in the search results.
     -> Click the Install button.
 
-## System Requirements:
+### System Requirements:
 
 The code is developed assuming the user has a multi-core CPU and CUDA-enabled NVIDIA GPU (i.e., a modern workstation running windows v10/11 or Linux).  It will, however, run just fine -- although more slowly -- on Windows or Linux machines without GPUs or an OSX computer (where NVIDIA GPUs are not supported).   
 
