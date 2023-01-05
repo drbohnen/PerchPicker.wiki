@@ -61,7 +61,7 @@ MATLAB Toolbox Requirements: Statistics and Machine Learning, Signal Processing,
   
         **predictedLabels** =  labels returned for each detection considered.  
         **predictedScores** =  detection scores 
-        **etimes**  =  event times in seconds since the beginning of file. 
+        **etimes**  =  event times in seconds since the beginning of file.   
         **Pcount**  =  total number of Perch Detections in waveform.  
         **Ocount**  =  total number of Other Detections in waveform.  
 
