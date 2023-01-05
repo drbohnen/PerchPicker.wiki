@@ -96,4 +96,15 @@ machine learning approaches using this massive archive of >6000 labeled perch an
 ## Labeling your own data and training a new classifier. 
 Users may want to incorporate additional (site-specific) training data and retrain a classifier.  
 
-The function ppLabeler 
+The function will let you assign labels to detected calls 
+and save labeled scalograms in subfolders 'perch', 'other' 
+
+**ppLabel(v24, station, filename, starttime, rootdirectory)** 
+
+**INPUTS**
+  **v24** = 24kHz sampled waveform; pressure corrected, unfiltered 
+            (e.g., 2 min record) 
+  **station** = e.g.,'C2'
+  **fname** = file name, e.g., '1074286637.190619031500.wav' used in file name
+  **starttime** = start time of vector, e.g., [yyyy,mm,dd,hh,MM,ss] 
+  **rootdir** = where to store the labeled folders 
