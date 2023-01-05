@@ -89,7 +89,7 @@ A Dryad Repository has been established to provide access to the labeled data us
 Bohnenstiehl, DelWayne (2023), PerchPicker classifier model v7: A catalog of American silver perch (Bairdiella chrysoura) calls for machine learning , Dryad, Dataset, https://doi.org/10.5061/dryad.4qrfj6qf0
 
 These data will be needed to retrain a model with new/additional training data (see below).  Users are encouraged to experiment with other 
-machine learning approaches using this massive archive of >6000 labeled perch and >6000 labeled other signals.  
+machine learning approaches using this massive archive of >6000 labeled perch and >6000 labeled other signals.  The workflow is not MATLAB-specific, so feel free to port PerchPicker to other languages. 
 
 
 ## Labeling your own data and training a new classifier. 
