@@ -101,10 +101,10 @@ The function will let you assign labels and save labeled scalograms in subfolder
 
 **INPUTS**
 
-  **v24** = 24kHz sampled waveform; pressure corrected, unfiltered 
-            (e.g., 2 min record).  
-  **station** = e.g.,'C2'. 
-  **fname** = file name, e.g., '1074286637.190619031500.wav' used in file name.
+     **v24** = 24kHz sampled waveform; pressure corrected, unfiltered 
+                 (e.g., 2 min record).  
+     **station** = e.g.,'C2'. 
+     **fname** = file name, e.g., '1074286637.190619031500.wav' used in file name.
 
-  **starttime** = start time of vector, e.g., [yyyy,mm,dd,hh,MM,ss].  
-  **rootdir** = where to store the labeled folders.  
+     **starttime** = start time of vector, e.g., [yyyy,mm,dd,hh,MM,ss].  
+     **rootdir** = where to store the labeled folders.  
