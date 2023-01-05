@@ -18,7 +18,7 @@ The approach presented here for the automated cataloging of silver perch vocaliz
 
 ## System Requirements:
 
-The code is developed assuming the user has a multi-core CPU and CUDA-enabled NVIDIA GPU (i.e., a modern workstation running windows v10/11 or Linux).  It will, however, run just fine -- although more slowly -- on Windows or Linux machines without GPUs or an OSX computer (where NVIDIA GPUs are not supported).   Just do a quick search of the .m file and comment/uncomment the lines where 'gpuarray' and 'gather' are called. 
+The code is developed assuming the user has a multi-core CPU and CUDA-enabled NVIDIA GPU (i.e., a modern workstation running windows v10/11 or Linux).  It will, however, run just fine -- although more slowly -- on Windows or Linux machines without GPUs or an OSX computer (where NVIDIA GPUs are not supported).   
 
 The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat Linux 8 and OSX v12 Monterey 
 
@@ -27,10 +27,18 @@ The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat L
 **1.** Load a sample of passive acoustic data, apply pressure corrections and resample at 24,000 Hz. One would typically feed in a 
        file a few minutes of data at a time. 
 
+     >> [y,fs]=audioread('201351190.170417222002.wav');  % soundtrap data sampled at 96 kHz. 
+     >> y=y(6*fs:126*fs); % trim off calibration pulse at the start of the file and read 120 seconds. 
+     >> gain=172.2; y=(y-mean(y))*(10^(gain/20));  % apply calibration to uPa 
+     >> y=resample(y,1,4);  % resample to 24kHz, with anti-aliad filter 
+
+
 **2.** Call the ppPerchPicker code: 
 
-[predictedLabels,predictedScores, etimes, Pcount, Ocount]= ... ppDeepPerchDetector(v24,station,fileID,rootdir,classifier,deleteflag,fstartdatetime) 
+     >>[predictedLabels,predictedScores, etimes, Pcount, Ocount]= ... 
+        ppDeepPerchDetector(y,'BB','201351190.170417222002.wav','./results',classifier,'none',datetime([2017,04,18,02,20,00]))
 
+**[predictedLabels,predictedScores, etimes, Pcount, Ocount]=ppDeepPerchDetector(v24,station,fileID,rootdir,classifier,deleteflag)** 
 
 **INPUT**  
 
