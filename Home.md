@@ -13,8 +13,8 @@ PerchPicker's approach to automated cataloging of silver perch vocalizations inv
 1.  Place the PerchPicker folder in your MATLAB path 
 2.  Install the ResNET50 model in MATLAB 
 
-    -> In MATLAB, try opening the Add-Ons Explorer (in the Home tab of the Toolstrip, see the Environment section.)
-    -> In the Add-Ons Explorer, search for "resnet-50".
+    -> In MATLAB, try opening the Add-Ons Explorer (in the home tab of the toolstrip)
+    -> In the Add-Ons Explorer, search for "reset-50".
     -> Open the "Deep Learning Toolbox Model for ResNet-50 Network" page in the search results.
     -> Click the Install button.
 
@@ -23,6 +23,7 @@ PerchPicker's approach to automated cataloging of silver perch vocalizations inv
 The code is developed assuming the user has a multi-core CPU and CUDA-enabled NVIDIA GPU (i.e., a modern workstation running windows v10/11 or Linux).  It will, however, run just fine -- although more slowly -- on Windows or Linux machines without GPUs or an OSX computer (where NVIDIA GPUs are not supported).   
 
 The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat Linux 8 and OSX v12 Monterey 
+MATLAB Toolbox Requirements: Statistics and Machine Learning, Signal Processing, Deep Learning 
 
 ## Using Perch Picker:
 
@@ -69,7 +70,7 @@ The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat L
  Note, if no perch sounds are classified Ptable.mat is not written.  
 
 
-The ppDeepPerchDetector function calls ppKSpicker (the kurtosis-SNR detector), which uses the functions fastsnr.m, fastkurt.m  and bandass_del.m 
+The ppDeepPerchDetector function calls ppKSpicker.m (the kurtosis-SNR detector) and ppMakescalo.m (generates wavelet scalogram images for ResNET50). These use the functions fastsnr.m, fastkurt.m  and bandass_del.m 
 
 ## Making a wrapper 
 Most users will what to make a wrapper script to feed data into the ppDeepPerchDetector function.  As everyone organizes their data somewhat differently, I have not included a wrapper here.  But if you'd like an example, feel free to reach out:
@@ -94,3 +95,5 @@ machine learning approaches using this massive archive of >6000 labeled perch an
 
 ## Labeling your own data and training a new classifier. 
 Users may want to incorporate additional (site-specific) training data and retrain a classifier.  
+
+The function ppLabeler 
