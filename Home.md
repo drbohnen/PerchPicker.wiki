@@ -66,6 +66,9 @@ The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat L
  here scalogram are stored, along with a Otable.mat and Ptable.mat.    
  Note, if no perch sounds are classified Ptable.mat is not written.  
 
+## Making a wrapper file 
+Most users will what to make a wrapper script to feed data into the ppDeepPerchDetector.  As everyone organizes their data somewhat different, I have not included a wrapper here.  But if you'd like an example script, feel free to reach out drbohnen [AT] ncsu.edu 
+
 ## How it works: 
 Bohnenstiehl, D.R (Bioacoustics in review), Automated cataloging of American silver perch (Bairdiella chrysoura) calls using machine learning.
 
@@ -73,3 +76,10 @@ Bohnenstiehl, D.R (Bioacoustics in review), Automated cataloging of American sil
 A Dryad Repository has been established to provide access to the labeled data used in training and testing: 
 
 Bohnenstiehl, DelWayne (2023), PerchPicker classifier model v7: A catalog of American silver perch (Bairdiella chrysoura) calls for machine learning , Dryad, Dataset, https://doi.org/10.5061/dryad.4qrfj6qf0
+
+These data will be needed to retrain a model with new/additional training data (see below).  Users are encourage to experiment with other 
+machine learning approaches using this massive archive of >6000 labeled perch and >6000 labeled other signals.  
+
+
+## Labeling your own data and training a new classifier. 
+Users may want to incorporate additional (site specify) training data and retrain a classifier.  
