@@ -1,6 +1,6 @@
 # Welcome to the PerchPicker wiki!
 
-PerchPicker is a MATLAB program designed to automate cataloging American Silver Perch (Bairdiella chrysoura) calls in passive acoustic datasets. 
+The American silver perch (Bairdiella chrysoura) is a numerically dominant and ecologically important species found throughout coastal habitats along the eastern United States and the Gulf of Mexico.  During spawning in the spring and summer, male silver perch produce distinctive knocking sounds to attract females.  These sounds are readily identifiable through aural and visual analysis of underwater acoustic recordings, providing a means to track their distribution and spawning activity.  PerchPicker is a MATLAB program designed to automate cataloging American Silver Perch (Bairdiella chrysoura) calls in passive acoustic datasets. 
 
 ![image](https://user-images.githubusercontent.com/56642536/210232691-acc4d4b5-7f94-49ad-8843-69d8136c6d65.png)
 
@@ -74,7 +74,12 @@ Most users will what to make a wrapper script to feed data into the ppDeepPerchD
 drbohnen [AT] ncsu.edu 
 
 ## How it works: 
+
+Please see: 
 Bohnenstiehl, D.R (Bioacoustics in review), Automated cataloging of American silver perch (Bairdiella chrysoura) calls using machine learning.
+
+The approach presented here utilizes a (1) detection stage, where candidate calls are identified based on the properties of signal kurtosis and signal-to-noise ratio, (2) a feature extraction stage where layer activations are returned from the pre-trained ResNet-50 convolutional neural network operating on a wavelet scalogram of the candidate signals, and (3) a one-vs-all supported-vector-machine classifier.  The labeled dataset used for training and testing consists of 6,000 perch calls and 6,000 other signals, which sample diverse acoustic conditions across eight sites within Pamlico Sound, NC USA.  The classifier accuracy is 98.9% when evaluated against the test data. Accompanying MATLAB codes provide a robust and efficient tool that can be used to monitor the vocalizations of American silver perch in passive acoustic datasets. 
+
 
 ## Accessing the labeled data: 
 A Dryad Repository has been established to provide access to the labeled data used in training and testing: 
