@@ -3,6 +3,7 @@
 The American silver perch (Bairdiella chrysoura) is a numerically dominant and ecologically important species found throughout coastal habitats along the eastern United States and the Gulf of Mexico.  During spawning in the spring and summer, male silver perch produce distinctive knocking sounds to attract females (Figure 1).  These sounds are readily identifiable through aural and visual analysis of underwater acoustic recordings, providing a means to track their distribution and spawning activity.  PerchPicker is a MATLAB program designed to automate cataloging American Silver Perch (Bairdiella chrysoura) calls in passive acoustic datasets. 
 
 ![image](https://user-images.githubusercontent.com/56642536/210232691-acc4d4b5-7f94-49ad-8843-69d8136c6d65.png)
+
 Figure 1. 
 
 PerchPicker's approach to automated cataloging of silver perch vocalizations involves three main steps: (1) detection of candidate sounds of interest, (2) extraction of relevant acoustic features from the sounds, and (3) binary classification of the sounds based on these features.  
