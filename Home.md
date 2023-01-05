@@ -66,4 +66,10 @@ The code has been developed and tested on MATLAB 2022a,b on windows 11, Redhat L
  here scalogram are stored, along with a Otable.mat and Ptable.mat.    
  Note, if no perch sounds are classified Ptable.mat is not written.  
 
+## How it works: 
+Bohnenstiehl, D.R (Bioacoustics in review), Automated cataloging of American silver perch (Bairdiella chrysoura) calls using machine learning.
 
+## Accessing the labeled data: 
+A Dryad Repository has been established to provide access to the labeled data used in training and testing: 
+
+Bohnenstiehl, DelWayne (2023), PerchPicker classifier model v7: A catalog of American silver perch (Bairdiella chrysoura) calls for machine learning , Dryad, Dataset, https://doi.org/10.5061/dryad.4qrfj6qf0
