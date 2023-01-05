@@ -28,7 +28,7 @@ MATLAB Toolbox Requirements: Statistics and Machine Learning, Signal Processing,
 ## Using Perch Picker:
 
 **1.** Load a sample of passive acoustic data, apply pressure corrections and resample at 24,000 Hz. One would typically feed in a 
-       file a few minutes of data at a time. 
+       few minutes of data at a time. 
 
      >> [y,fs]=audioread('201351190.170417222002.wav');  % soundtrap data sampled at 96 kHz. 
      >> y=y(6*fs:126*fs); % trim off calibration pulse at the start of the file and read 120 seconds. 
@@ -89,15 +89,13 @@ A Dryad Repository has been established to provide access to the labeled data us
 
 Bohnenstiehl, DelWayne (2023), PerchPicker classifier model v7: A catalog of American silver perch (Bairdiella chrysoura) calls for machine learning , Dryad, Dataset, https://doi.org/10.5061/dryad.4qrfj6qf0
 
-These data will be needed to retrain a model with new/additional training data (see below).  Users are encouraged to experiment with other 
-machine learning approaches using this massive archive of >6000 labeled perch and >6000 labeled other signals.  The workflow is not MATLAB-specific, so feel free to port PerchPicker to other languages. 
+These data would be needed IF you want to retrain a model, perhaps with new/additional site-specific training data (see below).  Users are encouraged to experiment with other machine learning approaches using this massive archive of >6000 labeled perch and >6000 labeled other signals.  The workflow is not MATLAB-specific, so feel free to port PerchPicker to other languages. 
 
 
 ## Labeling your own data and training a new classifier. 
 Users may want to incorporate additional (site-specific) training data and retrain a classifier.  
 
-The function will let you assign labels to detected calls 
-and save labeled scalograms in subfolders 'perch', 'other' 
+The function will let you assign labels and save labeled scalograms in subfolders 'perch', 'other' 
 
 **ppLabel(v24, station, filename, starttime, rootdirectory)** 
 
