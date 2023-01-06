@@ -91,6 +91,7 @@ Bohnenstiehl, DelWayne (2023), PerchPicker classifier model v7: A catalog of Ame
 
 These data would be needed IF you want to retrain a model, perhaps with new/additional site-specific training data (see below).  Users are encouraged to experiment with other machine learning approaches using this massive archive of >6000 labeled perch and >6000 labeled other signals.  The workflow is not MATLAB-specific, so feel free to port PerchPicker to other languages. 
 
+<img width="287" alt="image" src="https://user-images.githubusercontent.com/56642536/211027388-88895427-705e-4098-8682-7eecede73519.png">
 
 ## Labeling your own data and training a new classifier. 
 Users may want to incorporate additional (site-specific) training data and retrain a classifier.  
