@@ -83,6 +83,15 @@ Bohnenstiehl, D.R (Bioacoustics in review), Automated cataloging of American sil
 
 The approach presented here utilizes a (1) detection stage, where candidate calls are identified based on the properties of signal kurtosis and signal-to-noise ratio, (2) a feature extraction stage where layer activations are returned from the pre-trained ResNet-50 convolutional neural network operating on a wavelet scalogram of the candidate signals, and (3) a one-vs-all supported-vector-machine classifier.  The labeled dataset used for training and testing consists of 6,000 perch calls and 6,000 other signals, which sample diverse acoustic conditions across eight sites within Pamlico Sound, NC USA.  The classifier accuracy is 98.9% when evaluated against the test data. Accompanying MATLAB codes provide a robust and efficient tool that can be used to monitor the vocalizations of American silver perch in passive acoustic datasets. 
 
+<img width="285" alt="image" src="https://user-images.githubusercontent.com/56642536/211027577-12c8b6c9-6f5d-4c2e-bbdf-24bd3e6223f2.png">
+
+
+**Figure 2.**  Detection workflow. a) Spectrogram and b) unfiltered waveform over a data segment containing a series of four silver perch calls, a low-frequency toadfish boatwhistle beginning near 0.15 s and transient broadband signal near 0.32 s.  c) signal-to-noise ratio, d) kurtosis and e) derivative of kurtosis calculated on a 2-3.5 kHz bandpassed waveform.  Circles identify peaks in the differentiated kurtosis time series and associated signal-to-noise ratios in the 2-3.5 kHz band.  These candidate detections are passed to the classifier.    
+
+
+<img width="367" alt="image" src="https://user-images.githubusercontent.com/56642536/211027713-be61c4eb-cd6e-4f26-ad86-99f7994195d1.png">
+
+**Figure 3.** Classification workflow applied to the same data segment shown in Figure 4. A 30-ms-duration window of data (red box) is extracted from the unfiltered waveform around each detection and used to form a wavelet scalogram.  These images are fed into ResNet50 CNN, and activations from the fully connected layer (fc1000) are used as a feature vector for each detected signal.  SVM classifier is used to classify the detections based on the layer activations. 
 
 ## Accessing the labeled data: 
 A Dryad Repository has been established to provide access to the labeled data used in training and testing: 
