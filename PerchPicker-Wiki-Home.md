@@ -102,7 +102,9 @@ These data would be needed IF you want to retrain a model, perhaps with new/addi
 
 <img width="287" alt="image" src="https://user-images.githubusercontent.com/56642536/211027388-88895427-705e-4098-8682-7eecede73519.png">
 
-**Figure 4.**  A random sample of labeled data for a) perch and b) other classes.  Wavelet scalogram formed from 30 ms of data.  Each image's frequency range (y-axis) extends from 1 to 12 kHz.  ## Labeling your own data and training a new classifier. 
+**Figure 4.**  A random sample of labeled data for a) perch and b) other classes.  Wavelet scalogram formed from 30 ms of data.  Each image's frequency range (y-axis) extends from 1 to 12 kHz.  
+
+## Labeling your own data and training a new classifier. 
 Users may want to incorporate additional (site-specific) training data and retrain a classifier.  
 
 The function will let you assign labels and save labeled scalograms in subfolders 'perch', 'other' 
