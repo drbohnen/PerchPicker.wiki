@@ -33,8 +33,12 @@ MATLAB Toolbox Requirements: Statistics and Machine Learning, Signal Processing,
         >> [y,fs]=audioread('201351190.170417222002.wav');  % soundtrap data sampled at 96 kHz. 
         >> y=y(6*fs:126*fs); % trim off calibration pulse at the start of the file and read 120 seconds. 
         >> gain=172.2; y=(y-mean(y))*(10^(gain/20));  % apply calibration to uPa 
-        >> y=resample(y,1,4);  % resample to 24kHz, with anti-aliad filter 
+        >> y=resample(y,1,4);  % resample to 24kHz, with anti-alias filter and correct for filter delay. 
 
+
+        {Note that if your original sample rate is not an easy multiple of 24,000, use the MATLAB rat function to
+         determine by what factor 'p' to first upsample the data, before applying an anti-alias filter and downsampling by 'q'. 
+         For example, if you collected data at 50,000 Hz.  [p,q] = rat(24000/50000); y = resample(y,p,q) } 
 
 **2.** Call the ppPerchPicker code: 
 
