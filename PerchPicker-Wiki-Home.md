@@ -36,9 +36,10 @@ MATLAB Toolbox Requirements: Statistics and Machine Learning, Signal Processing,
         >> y=resample(y,1,4);  % resample to 24kHz, with anti-alias filter and correct for filter delay. 
 
 
-        {Note that if your original sample rate is not an easy multiple of 24,000, use the MATLAB rat function to
-         determine by what factor 'p' to first upsample the data, before applying an anti-alias filter and downsampling by 'q'. 
-         For example, if you collected data at 50,000 Hz.  [p,q] = rat(24000/50000); y = resample(y,p,q) } 
+        {Note that if your original sample rate is not an easy multiple of 24,000, use the MATLAB rat 
+         function to determine by what factor 'p' to first upsample the data, before applying an 
+         anti-aliasing filter and downsampling by 'q'. For example, if you collected data at 50,000 Hz.  
+         [p,q] = rat(24000/50000); y = resample(y,p,q) } 
 
 **2.** Call the ppPerchPicker code: 
 
